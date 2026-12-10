@@ -1,3 +1,11 @@
+> **This repository has moved.** figpress-apps is now developed in
+> [nstarman/figpress](https://github.com/nstarman/figpress), in
+> [`packages/figpress-apps`](https://github.com/nstarman/figpress/tree/main/packages/figpress-apps), with its
+> full history. Releases from 2026.12.10 are tagged `figpress-apps/vYYYY.MM.DD` there; this repository is
+> archived and stays readable, with its tags and releases up to 2026.11.08 (older pins keep working). Install as
+> before, `pip install figpress-apps`. The gallery is at <https://nstarkman.space/figpress/apps/>; this
+> repository's old gallery address redirects to it.
+
 # figpress-apps
 
 *Formerly **figkit** (renamed in 2026.10.28; the [changelog](CHANGELOG.md) says how to move an app).
