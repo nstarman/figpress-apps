@@ -1,9 +1,11 @@
 name: gallery
 
-# Builds the examples with the released package and publishes them on GitHub Pages.
+# figpress-apps moved into https://github.com/nstarman/figpress (packages/figpress-apps), and the gallery
+# to https://nstarkman.space/figpress/apps/. One repository has one GitHub Pages site, so this repository's
+# site, which served the old address nstarkman.space/figpress-apps/, now only redirects it to the new one:
+# redirect/ is built by site/build_redirect.py in nstarman/figpress (specs/002-monorepo there). Run by hand
+# after a change; nothing releases from this repository any more.
 on:
-  release:
-    types: [published]
   workflow_dispatch:
 
 permissions:
@@ -20,13 +22,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v6
-      - run: uv sync
-      - name: Build the gallery (every example, served + single file, and the index)
-        run: uv run python examples/gallery.py site
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: redirect
 
   deploy:
     needs: build
